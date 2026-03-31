@@ -1,6 +1,6 @@
 # Agent Skills
 
-Agent Skills for practical job search and career workflows. Installable via the [Skills CLI](https://github.com/nicolo-ribaudo/skills).
+Agent Skills for practical job search and career workflows. Installable via the [Skills CLI](https://github.com/vercel-labs/skills).
 
 ## How to Use
 

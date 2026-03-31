@@ -1,6 +1,6 @@
 # Agent Skills
 
-实用的求职和职业发展 Agent 技能。可通过 [Skills CLI](https://github.com/nicolo-ribaudo/skills) 安装。
+实用的求职和职业发展 Agent 技能。可通过 [Skills CLI](https://github.com/vercel-labs/skills) 安装。
 
 ## 使用方法
 

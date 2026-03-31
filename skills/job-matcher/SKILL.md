@@ -19,9 +19,9 @@ Use this skill when the user:
 
 Do not use this skill when:
 
-- The user wants career advice without job searching (use a career coaching skill)
-- The user wants interview prep (use a mock interview skill)
-- The user wants resume editing (use a resume review skill)
+- The user wants career advice without job searching
+- The user wants interview prep or mock interviews
+- The user wants resume editing or formatting help
 
 ## Prerequisites
 
@@ -45,7 +45,10 @@ If neither source is available, inform the user and help them set one up.
 ### Phase 1: Resume Input and Profile Extraction
 
 Accept the user's resume via:
-- **File path**: Read PDF, MD, or TXT from the provided path
+- **File path**: Read MD or TXT directly. For PDF files, extract text using one of these methods (try in order):
+  1. `python3 -c "from pypdf import PdfReader; print('\n'.join(p.extract_text() or '' for p in PdfReader('FILE').pages))"` (if pypdf installed)
+  2. `pdftotext FILE -` (if poppler-utils installed)
+  3. `strings FILE | head -500` (last resort — noisy but works everywhere)
 - **Pasted text**: User pastes resume content directly
 
 Extract a structured profile:
