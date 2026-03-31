@@ -1,6 +1,6 @@
 # Agent Skills
 
-Agent Skills for practical job search and career workflows. Installable via the [Skills CLI](https://github.com/vercel-labs/skills).
+Agent Skills for career workflows and decision-making. Installable via the [Skills CLI](https://github.com/vercel-labs/skills).
 
 ## How to Use
 
@@ -26,6 +26,7 @@ bunx skills add washi4/skills --skill job-matcher
 
 | Name | Description | Bundled Assets |
 |------|-------------|----------------|
+| [`elon-advisor`](skills/elon-advisor/SKILL.md) | Elon Musk thinking advisor — apply first-principles reasoning, mental models, and decision frameworks from "The Book of Elon" to your toughest decisions. | — |
 | [`job-matcher`](skills/job-matcher/SKILL.md) | AI-powered job matching — search Boss直聘 and Google Jobs, score and rank listings against your resume. | `references/` |
 
 ## Repository Layout
